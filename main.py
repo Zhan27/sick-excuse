@@ -1,7 +1,7 @@
 """Writes one line to /output/entry.txt."""
 from pathlib import Path
 
-LINE = 'I cannot come in today; I am sick and need rest.'
+LINE = "I can't come in: I sneezed once this morning and my cat has already started dividing up my belongings."
 
 def main():
     out = Path("/output")
